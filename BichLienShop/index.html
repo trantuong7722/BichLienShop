@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bích Liên Shop | Trà thiên nhiên</title>
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background: #fff;
+            color: #000;
+            line-height: 1.6;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #fff;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 15px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        header h1 {
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+        nav a {
+            margin-left: 25px;
+            font-size: 14px;
+        }
+        nav a:hover { opacity: 0.6; }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: url('images/banner-tra-xanh.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255,255,255,0.6);
+        }
+        .hero-content {
+            position: relative;
+            max-width: 700px;
+        }
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: #000;
+            color: #fff;
+            font-size: 15px;
+        }
+        .btn:hover { background: #333; }
+
+        /* SECTION */
+        section {
+            padding: 100px 60px;
+        }
+        section h3 {
+            font-size: 30px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* PRODUCTS */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .product {
+            border: 1px solid #e5e5e5;
+            padding: 25px;
+            text-align: center;
+        }
+        .product h4 { margin-bottom: 10px; }
+
+        /* ABOUT */
+        .about {
+            background: url('images/tra-thien-nhien.jpg') center/cover fixed;
+            position: relative;
+            color: #000;
+        }
+        .about::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255,255,255,0.85);
+        }
+        .about-content {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        /* CONTACT BUBBLE */
+        .contact-bubble {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 999;
+        }
+        .contact-bubble a {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #000;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            animation: float 3s ease-in-out infinite;
+        }
+        .contact-bubble a:nth-child(2) { animation-delay: .5s; }
+        .contact-bubble a:nth-child(3) { animation-delay: 1s; }
+
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        footer {
+            border-top: 1px solid #e5e5e5;
+            padding: 30px;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        }
+
+        @media(max-width:768px){
+            header{padding:15px 20px;}
+            section{padding:80px 20px;}
+            .hero h2{font-size:32px;}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BÍCH LIÊN SHOP</h1>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#sanpham">Sản phẩm</a>
+        <a href="#gioithieu">Giới thiệu</a>
+    </nav>
+</header>
+
+<div id="home" class="hero">
+    <div class="hero-content">
+        <h2>Trà thiên nhiên – Thanh mát mỗi ngày</h2>
+        <p>Chuyên các loại trà đậu, trà xanh tốt cho sức khỏe – an toàn & dễ uống.</p>
+        <a href="#sanpham" class="btn">Xem sản phẩm</a>
+    </div>
+</div>
+
+<section id="sanpham">
+    <h3>Sản phẩm của shop</h3>
+    <div class="products">
+        <div class="product"><h4>Trà đậu đen rang</h4></div>
+        <div class="product"><h4>Trà đậu đen gạo lứt</h4></div>
+        <div class="product"><h4>Trà xanh thường</h4></div>
+        <div class="product"><h4>Trà xanh loại ngon</h4></div>
+    </div>
+</section>
+
+<section id="gioithieu" class="about">
+    <div class="about-content">
+        <h3>Về Bích Liên Shop</h3>
+        <p>Bích Liên Shop chuyên cung cấp các loại trà thiên nhiên như trà đậu đen, trà gạo lứt và trà xanh. Sản phẩm phù hợp cho người uống hàng ngày, hướng đến lối sống lành mạnh.</p>
+    </div>
+</section>
+
+<!-- CONTACT FLOATING -->
+<div class="contact-bubble">
+    <a href="https://www.facebook.com/bichlien.huynh.1447" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.tiktok.com/@.bichlien2812" target="_blank"><i class="fab fa-tiktok"></i></a>
+    <a href="tel:0325697340"><i class="fas fa-phone"></i></a>
+</div>
+
+<footer>
+    © 2026 Bích Liên Shop – Trà thiên nhiên
+</footer>
+
+</body>
+</html>
+
